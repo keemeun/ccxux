@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>거래글 등록 - 플리마켓</title>
+    <link rel="stylesheet" href="trade-register.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <button class="back-button" aria-label="뒤로가기">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <h1 class="header-title">거래글 등록</h1>
+            <div class="header-spacer"></div>
+        </header>
+
+        <main class="main-content">
+            <form class="register-form">
+                <!-- 이미지 업로드 섹션 -->
+                <section class="form-section">
+                    <label class="section-label">사진</label>
+                    <div class="image-upload-area">
+                        <div class="image-preview-container">
+                            <div class="image-preview-item">
+                                <button type="button" class="image-remove-btn" aria-label="이미지 삭제">
+                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </button>
+                                <div class="image-placeholder">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="image-preview-item empty">
+                                <label for="image-upload" class="image-upload-label">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </label>
+                                <input type="file" id="image-upload" class="image-upload-input" accept="image/*" multiple>
+                            </div>
+                        </div>
+                        <p class="image-upload-hint">최대 10장까지 업로드 가능</p>
+                    </div>
+                </section>
+
+                <!-- 제목 입력 -->
+                <section class="form-section">
+                    <label for="title" class="section-label">제목</label>
+                    <input 
+                        type="text" 
+                        id="title" 
+                        class="form-input" 
+                        placeholder="제목을 입력해주세요"
+                        maxlength="50"
+                    >
+                    <div class="input-counter">
+                        <span class="current-count">0</span>/<span class="max-count">50</span>
+                    </div>
+                </section>
+
+                <!-- 카테고리 선택 -->
+                <section class="form-section">
+                    <label for="category" class="section-label">카테고리</label>
+                    <select id="category" class="form-select">
+                        <option value="">카테고리를 선택해주세요</option>
+                        <option value="electronics">전자제품</option>
+                        <option value="fashion">패션/의류</option>
+                        <option value="furniture">가구/인테리어</option>
+                        <option value="books">도서/티켓/문구</option>
+                        <option value="sports">스포츠/레저</option>
+                        <option value="beauty">뷰티/미용</option>
+                        <option value="food">식품</option>
+                        <option value="etc">기타</option>
+                    </select>
+                </section>
+
+                <!-- 가격 입력 -->
+                <section class="form-section">
+                    <label for="price" class="section-label">가격</label>
+                    <div class="price-input-wrapper">
+                        <input 
+                            type="text" 
+                            id="price" 
+                            class="form-input price-input" 
+                            placeholder="0"
+                            inputmode="numeric"
+                        >
+                        <span class="price-unit">원</span>
+                    </div>
+                    <div class="price-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="negotiable" class="checkbox-input">
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-text">가격 협상 가능</span>
+                        </label>
+                    </div>
+                </section>
+
+                <!-- 설명 입력 -->
+                <section class="form-section">
+                    <label for="description" class="section-label">설명</label>
+                    <textarea 
+                        id="description" 
+                        class="form-textarea" 
+                        placeholder="상품에 대한 설명을 입력해주세요"
+                        rows="8"
+                        maxlength="1000"
+                    ></textarea>
+                    <div class="input-counter">
+                        <span class="current-count">0</span>/<span class="max-count">1000</span>
+                    </div>
+                </section>
+
+                <!-- 거래 방식 -->
+                <section class="form-section">
+                    <label class="section-label">거래 방식</label>
+                    <div class="trade-method-group">
+                        <label class="radio-label">
+                            <input type="radio" name="trade-method" value="direct" class="radio-input" checked>
+                            <span class="radio-custom"></span>
+                            <span class="radio-text">직거래</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="trade-method" value="delivery" class="radio-input">
+                            <span class="radio-custom"></span>
+                            <span class="radio-text">택배거래</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="trade-method" value="both" class="radio-input">
+                            <span class="radio-custom"></span>
+                            <span class="radio-text">직거래 + 택배거래</span>
+                        </label>
+                    </div>
+                </section>
+
+                <!-- 거래 희망 지역 -->
+                <section class="form-section">
+                    <label for="location" class="section-label">거래 희망 지역</label>
+                    <input 
+                        type="text" 
+                        id="location" 
+                        class="form-input" 
+                        placeholder="지역을 입력해주세요"
+                    >
+                </section>
+
+                <!-- 하단 고정 버튼 -->
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary">임시저장</button>
+                    <button type="submit" class="btn-primary">등록하기</button>
+                </div>
+            </form>
+        </main>
+    </div>
+
+    <script>
+        // 글자 수 카운터
+        const titleInput = document.getElementById('title');
+        const descriptionTextarea = document.getElementById('description');
+        
+        function updateCounter(input, counterSelector) {
+            const counter = input.closest('.form-section').querySelector(counterSelector);
+            if (counter) {
+                const currentCount = counter.querySelector('.current-count');
+                if (currentCount) {
+                    currentCount.textContent = input.value.length;
+                }
+            }
+        }
+
+        titleInput.addEventListener('input', () => {
+            updateCounter(titleInput, '.input-counter');
+        });
+
+        descriptionTextarea.addEventListener('input', () => {
+            updateCounter(descriptionTextarea, '.input-counter');
+        });
+
+        // 가격 입력 포맷팅
+        const priceInput = document.getElementById('price');
+        priceInput.addEventListener('input', (e) => {
+            let value = e.target.value.replace(/[^0-9]/g, '');
+            if (value) {
+                value = parseInt(value).toLocaleString('ko-KR');
+            }
+            e.target.value = value;
+        });
+
+        // 이미지 업로드 미리보기
+        const imageUpload = document.getElementById('image-upload');
+        imageUpload.addEventListener('change', (e) => {
+            const files = Array.from(e.target.files);
+            const container = document.querySelector('.image-preview-container');
+            
+            files.forEach(file => {
+                if (file.type.startsWith('image/')) {
+                    const reader = new FileReader();
+                    reader.onload = (event) => {
+                        const item = document.createElement('div');
+                        item.className = 'image-preview-item';
+                        item.innerHTML = `
+                            <button type="button" class="image-remove-btn" aria-label="이미지 삭제">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                            <img src="${event.target.result}" alt="업로드된 이미지">
+                        `;
+                        container.insertBefore(item, container.querySelector('.image-preview-item.empty'));
+                        
+                        // 삭제 버튼 이벤트
+                        item.querySelector('.image-remove-btn').addEventListener('click', () => {
+                            item.remove();
+                        });
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+        });
+
+        // 이미지 삭제 버튼
+        document.querySelectorAll('.image-remove-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.target.closest('.image-preview-item').remove();
+            });
+        });
+
+        // 폼 제출
+        document.querySelector('.register-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            // 여기에 실제 제출 로직 추가
+            alert('거래글이 등록되었습니다.');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+/* 본문 카드: 흰색, 옅은 테두리 또는 넓은 부드러운 그림자, padding 60px 이상 */
+.card {
+  background: #FFFFFF;
+  border-radius: var(--radius-card);
+  border: 1px solid rgba(2, 32, 71, 0.05);
+  border-bottom: none;
+  padding: 48px;
+  min-height: 360px;
+}
+
+.placeholder {
+  font-family: var(--font-family);
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.cardTitle {
+  font-family: var(--font-family);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.5;
+  color: var(--color-text-primary);
+  margin: 0 0 12px;
+}
+
+.cardDesc {
+  font-family: var(--font-family);
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin: 0 0 32px;
+}
+
+.principleList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.principleList section {
+  padding-top: 32px;
+  padding-bottom: 36px;
+}
+
+.principleList section:first-child {
+  padding-top: 0;
+}
+
+.sectionBlock {
+  margin-bottom: 52px;
+}
+
+.sectionBlock:last-child {
+  margin-bottom: 0;
+}
+
+.tableWrap {
+  margin-top: 12px;
+  overflow-x: auto;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-family);
+  font-size: 17px;
+  line-height: 1.8;
+  background: #FFFFFF;
+  color: var(--color-text-secondary);
+  border: 1px solid rgba(2, 32, 71, 0.05);
+  border-radius: var(--radius-m);
+}
+
+.dataTable th,
+.dataTable td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid rgba(2, 32, 71, 0.05);
+}
+
+.dataTable tr:last-child td {
+  border-bottom: none;
+}
+
+.dataTable th {
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.dataTable th:first-child,
+.dataTable td:first-child {
+  min-width: 180px;
+}
+
+.dataTable td {
+  color: var(--color-text-secondary);
+}
+
+.dataTable .tableCategory {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.body {
+  font-family: var(--font-family);
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  white-space: pre-wrap;
+}

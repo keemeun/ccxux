@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가격 입력 - 플리마켓</title>
+    <link rel="stylesheet" href="price-input.css">
+</head>
+<body>
+    <div class="overlay">
+        <div class="modal-container">
+            <!-- Status Bar -->
+            <div class="status-bar">
+                <div class="status-left">
+                    <span class="time">9:41</span>
+                </div>
+                <div class="status-right">
+                    <svg class="status-icon" width="17" height="11" viewBox="0 0 17 11" fill="none">
+                        <rect x="0.5" y="0.5" width="4" height="10" rx="1" stroke="currentColor" stroke-width="1"/>
+                        <rect x="5.5" y="2.5" width="4" height="8" rx="1" stroke="currentColor" stroke-width="1"/>
+                        <rect x="10.5" y="4.5" width="4" height="6" rx="1" stroke="currentColor" stroke-width="1"/>
+                        <rect x="15.5" y="6.5" width="1" height="4" rx="0.5" fill="currentColor"/>
+                    </svg>
+                    <svg class="status-icon" width="15" height="11" viewBox="0 0 15 11" fill="none">
+                        <path d="M1 5.5C1 3.01472 3.01472 1 5.5 1C7.98528 1 10 3.01472 10 5.5C10 7.98528 7.98528 10 5.5 10C3.01472 10 1 7.98528 1 5.5Z" stroke="currentColor" stroke-width="1"/>
+                        <path d="M10 5.5L14 1" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+                    </svg>
+                    <svg class="status-icon battery" width="24" height="12" viewBox="0 0 24 12" fill="none">
+                        <rect x="0.5" y="2.5" width="19" height="7" rx="1" stroke="currentColor" stroke-width="1"/>
+                        <rect x="20" y="4.5" width="2" height="3" rx="0.5" fill="currentColor"/>
+                        <rect x="2" y="4" width="16" height="4" rx="0.5" fill="currentColor"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Header -->
+            <div class="header">
+                <div class="header-top">
+                    <span class="header-title">등록</span>
+                    <button class="close-button" aria-label="닫기">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- Progress Indicator -->
+                <div class="progress-indicator">
+                    <div class="progress-step completed">
+                        <svg class="step-check" width="12" height="10" viewBox="0 0 12 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1 5L4.5 8.5L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step active">
+                        <span class="step-number">2</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step">
+                        <span class="step-number">3</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="content">
+                <h1 class="content-title">가격을 입력해 주세요.</h1>
+                
+                <!-- Price Input -->
+                <div class="price-input-container">
+                    <input 
+                        type="text" 
+                        id="price-input" 
+                        class="price-input" 
+                        placeholder="0"
+                        value="10,000"
+                        readonly
+                    >
+                    <button class="clear-button" id="clear-btn" aria-label="지우기">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 4L4 12M4 4L12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <span class="price-unit">원</span>
+                </div>
+
+                <!-- Confirm Button -->
+                <button class="confirm-button" id="confirm-btn">확인</button>
+            </div>
+
+            <!-- Keypad -->
+            <div class="keypad">
+                <div class="keypad-row">
+                    <button class="keypad-key" data-value="1">
+                        <span class="key-number">1</span>
+                    </button>
+                    <button class="keypad-key" data-value="2">
+                        <span class="key-number">2</span>
+                        <span class="key-letters">ABC</span>
+                    </button>
+                    <button class="keypad-key" data-value="3">
+                        <span class="key-number">3</span>
+                        <span class="key-letters">DEF</span>
+                    </button>
+                </div>
+                <div class="keypad-row">
+                    <button class="keypad-key" data-value="4">
+                        <span class="key-number">4</span>
+                        <span class="key-letters">GHI</span>
+                    </button>
+                    <button class="keypad-key" data-value="5">
+                        <span class="key-number">5</span>
+                        <span class="key-letters">JKL</span>
+                    </button>
+                    <button class="keypad-key" data-value="6">
+                        <span class="key-number">6</span>
+                        <span class="key-letters">MNO</span>
+                    </button>
+                </div>
+                <div class="keypad-row">
+                    <button class="keypad-key" data-value="7">
+                        <span class="key-number">7</span>
+                        <span class="key-letters">PQRS</span>
+                    </button>
+                    <button class="keypad-key" data-value="8">
+                        <span class="key-number">8</span>
+                        <span class="key-letters">TUV</span>
+                    </button>
+                    <button class="keypad-key" data-value="9">
+                        <span class="key-number">9</span>
+                        <span class="key-letters">WXYZ</span>
+                    </button>
+                </div>
+                <div class="keypad-row">
+                    <button class="keypad-key special" data-value="special">
+                        <span class="key-special">+*#</span>
+                    </button>
+                    <button class="keypad-key" data-value="0">
+                        <span class="key-number">0</span>
+                    </button>
+                    <button class="keypad-key delete" data-value="delete" aria-label="삭제">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="6" width="12" height="1.5" rx="0.75" fill="currentColor"/>
+                            <path d="M7 6V5C7 4.44772 7.44772 4 8 4H12C12.5523 4 13 4.44772 13 5V6M9 9V13M11 9V13M6 6H14L13.5 15C13.5 15.5523 13.0523 16 12.5 16H7.5C6.94772 16 6.5 15.5523 6.5 15L6 6Z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Home Indicator -->
+            <div class="home-indicator"></div>
+        </div>
+    </div>
+
+    <script>
+        const priceInput = document.getElementById('price-input');
+        const clearButton = document.getElementById('clear-btn');
+        const confirmButton = document.getElementById('confirm-btn');
+        const keypadKeys = document.querySelectorAll('.keypad-key[data-value]');
+
+        let priceValue = 10000;
+
+        // 키패드 입력 처리
+        keypadKeys.forEach(key => {
+            key.addEventListener('click', () => {
+                const value = key.getAttribute('data-value');
+                
+                if (value === 'delete') {
+                    // 삭제: 마지막 숫자 제거
+                    priceValue = Math.floor(priceValue / 10);
+                    updatePriceDisplay();
+                } else if (value === 'special') {
+                    // 특수문자는 무시
+                    return;
+                } else {
+                    // 숫자 추가 (최대 9자리)
+                    const numValue = parseInt(value);
+                    if (priceValue.toString().length < 9) {
+                        priceValue = priceValue * 10 + numValue;
+                        updatePriceDisplay();
+                    }
+                }
+            });
+        });
+
+        // 가격 표시 업데이트
+        function updatePriceDisplay() {
+            if (priceValue === 0) {
+                priceInput.value = '';
+                clearButton.classList.add('hidden');
+            } else {
+                priceInput.value = priceValue.toLocaleString('ko-KR');
+                clearButton.classList.remove('hidden');
+            }
+            
+            // 확인 버튼 활성화/비활성화
+            if (priceValue > 0) {
+                confirmButton.disabled = false;
+                confirmButton.classList.add('active');
+            } else {
+                confirmButton.disabled = true;
+                confirmButton.classList.remove('active');
+            }
+        }
+
+        // 지우기 버튼
+        clearButton.addEventListener('click', () => {
+            priceValue = 0;
+            updatePriceDisplay();
+        });
+
+        // 확인 버튼
+        confirmButton.addEventListener('click', () => {
+            if (priceValue > 0) {
+                // 실제로는 부모 창이나 이벤트로 값 전달
+                console.log('가격:', priceValue);
+                // window.parent.postMessage({ type: 'price', value: priceValue }, '*');
+                alert(`가격 ${priceValue.toLocaleString('ko-KR')}원이 설정되었습니다.`);
+            }
+        });
+
+        // 초기 상태 설정
+        updatePriceDisplay();
+    </script>
+</body>
+</html>

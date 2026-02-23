@@ -1,0 +1,170 @@
+/* 토스 FAQ 스타일: 토스 블루 강조, grey-100 보더 */
+
+.wrapper {
+  margin-top: 20px;
+}
+
+.tabList {
+  position: relative;
+  display: flex;
+  gap: 4px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--toss-grey-100);
+}
+
+.tab {
+  position: relative;
+  z-index: 1;
+  padding: 10px 16px;
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #8b95a1;
+  background: none;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.tab:first-child {
+  padding-left: 0;
+}
+
+.tab span {
+  font-size: 18px;
+}
+
+.tab:hover {
+  color: #8b95a1;
+}
+
+.tabActive {
+  font-weight: 600;
+  color: #191f28;
+}
+
+.slidingIndicator {
+  position: absolute;
+  bottom: -1px;
+  height: 3px;
+  background: #191f28;
+  border-radius: 0;
+  pointer-events: none;
+}
+
+.panel {
+  min-height: 80px;
+  margin-top: 24px;
+}
+
+.content {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+}
+
+.contentBlock {
+  margin-bottom: 1em;
+}
+
+.contentBlock:last-child {
+  margin-bottom: 0;
+}
+
+.contentBlockTitle {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  margin-bottom: 0.25em;
+}
+
+.contentBlockBody {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  padding-left: 1.25em;
+}
+
+.contentBlockBodyNoIndent {
+  padding-left: 0;
+}
+
+.contentBlockBodyNoGap .bodyItem {
+  margin-bottom: 0;
+}
+
+.contentBlockBodyNoGap .bodySubhead {
+  margin-top: 0.25em;
+  margin-bottom: 0;
+}
+
+.contentBlockBodyNoGap .bodySubhead:first-child {
+  margin-top: 0;
+}
+
+/* 번호 소제목(2번·3번 블록) 위쪽 여백 */
+.contentBlockBodyNoGap .bodySubhead:not(:first-child) {
+  margin-top: 1.25em;
+}
+
+.bodyItem {
+  display: flex;
+  margin-bottom: calc(0.5em - 2px);
+}
+
+.bodyItem:last-child {
+  margin-bottom: 0;
+}
+
+.bodyBullet {
+  flex-shrink: 0;
+  margin-right: 0.35em;
+}
+
+.bodyItemContent {
+  flex: 1;
+  min-width: 0;
+  color: rgba(78, 89, 104, 1);
+}
+
+.bodyItemLabel {
+  font-weight: 400;
+}
+
+.bodyItemDesc {
+  margin-left: 0;
+}
+
+.bodySubhead {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  margin-top: 0.75em;
+  margin-bottom: calc(0.25em + 2px);
+}
+
+.bodySubhead:first-child {
+  margin-top: 0;
+}
+
+.bodySubItem {
+  padding-left: 1.5em;
+  margin-bottom: 0.25em;
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(78, 89, 104, 1);
+}
+
+.bodyParagraph {
+  margin-bottom: 0.5em;
+}
+
+.bodyParagraph:last-child {
+  margin-bottom: 0;
+}

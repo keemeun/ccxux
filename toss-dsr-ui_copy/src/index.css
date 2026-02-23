@@ -1,0 +1,52 @@
+/* 토스피드 DSR 레퍼런스 (toss.im/tossfeed/calculator/dsr) */
+:root {
+  --color-bg: #FFFFFF;
+  --color-bg-sub: #f2f4f6;
+  --color-card-bg: #ffffff;
+  --color-border: #f2f4f6;
+
+  --color-text-primary: #191f28;
+  --color-text-secondary: #4e5968;
+  --color-tab-inactive: #8b95a1;
+
+  --color-toss-blue: #3182f8;
+  --color-sidebar-active-bg: #f2f8ff;
+
+  --font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Apple SD Gothic Neo", sans-serif;
+
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 16px;
+  --radius-card: 24px;
+  --radius-full: 999px;
+  --shadow-card: 0 20px 40px rgba(0, 0, 0, 0.06);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--color-text-primary);
+  background: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}

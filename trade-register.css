@@ -1,0 +1,488 @@
+/* 디자인 시스템 변수 정의 */
+:root {
+  /* Neutral - Background */
+  --neutral-bg-default: #ffffff;
+  --neutral-bg-base-basic: #f0f0f0;
+  --neutral-bg-base-mainHome: #edf0f4;
+  --neutral-bg-raised-1: #f8f9fa;
+  --neutral-bg-raised-2: #ffffff;
+  --neutral-bg-separated-2: #e5e5e5;
+  --neutral-bg-dimmed-ghost: #00000008;
+  --neutral-bg-dimmed-subtle: #0000000a;
+  --neutral-bg-dimmed-default: #00000014;
+  --neutral-bg-dimmed-bold: #0000001a;
+
+  /* Neutral - Foreground */
+  --neutral-fg-default: #000000;
+  --neutral-fg-subtle-1: #2e2e2e;
+  --neutral-fg-subtle-2: #424242;
+  --neutral-fg-subtle-3: #737373;
+  --neutral-fg-decorative-1: #a3a3a3;
+  --neutral-fg-decorative-2: #c9c9c9;
+  --neutral-fg-decorative-3: #e5e5e5;
+  --neutral-fg-disabled: #00000033;
+
+  /* Neutral - Stroke */
+  --neutral-stroke-default: #00000026;
+  --neutral-stroke-subtle-1: #0000001a;
+  --neutral-stroke-subtle-2: #0000000f;
+  --neutral-stroke-subtle-3: #0000000a;
+  --neutral-stroke-divider: #00000014;
+  --neutral-stroke-disabled-1: #00000033;
+
+  /* Primary */
+  --primary-bg-default: #03a94d;
+  --primary-bg-decorative: #03c75a;
+  --primary-bg-subtle-1: #e6f9ee;
+  --primary-fg-default: #03a94d;
+  --primary-fg-decorative: #03c75a;
+  --primary-stroke-default: #03a94d;
+
+  /* Effect */
+  --effect-soft-hover: #0000000f;
+  --effect-solid-hover: #00000026;
+  --effect-soft-down: #00000026;
+  --effect-solid-down: #0000004d;
+}
+
+/* 기본 스타일 리셋 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, 'Apple SD Gothic Neo', 'SF Pro Text', BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--neutral-bg-base-mainHome);
+  color: var(--neutral-fg-default);
+  letter-spacing: -0.3px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: 768px;
+  margin: 0 auto;
+  background-color: var(--neutral-bg-default);
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--neutral-stroke-divider);
+  background-color: var(--neutral-bg-default);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: none;
+  color: var(--neutral-fg-default);
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.back-button:hover {
+  background-color: var(--effect-soft-hover);
+}
+
+.back-button:active {
+  background-color: var(--effect-soft-down);
+}
+
+.header-title {
+  font-size: 20px;
+  line-height: 25px;
+  font-weight: 600;
+  color: var(--neutral-fg-default);
+  letter-spacing: -0.3px;
+}
+
+.header-spacer {
+  width: 40px;
+}
+
+/* Main Content */
+.main-content {
+  padding: 24px 16px 100px;
+}
+
+/* Form Section */
+.form-section {
+  margin-bottom: 32px;
+}
+
+.section-label {
+  display: block;
+  font-size: 16px;
+  line-height: 21px;
+  font-weight: 600;
+  color: var(--neutral-fg-default);
+  margin-bottom: 12px;
+  letter-spacing: -0.3px;
+}
+
+/* Input Styles */
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  line-height: 25px;
+  color: var(--neutral-fg-default);
+  background-color: var(--neutral-bg-default);
+  border: 1px solid var(--neutral-stroke-default);
+  border-radius: 8px;
+  font-family: inherit;
+  letter-spacing: -0.3px;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--primary-stroke-default);
+  background-color: var(--neutral-bg-default);
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: var(--neutral-fg-subtle-3);
+}
+
+.form-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%23737373' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.input-counter {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--neutral-fg-subtle-3);
+  letter-spacing: -0.3px;
+}
+
+.current-count {
+  color: var(--neutral-fg-subtle-2);
+}
+
+/* Price Input */
+.price-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.price-input {
+  flex: 1;
+}
+
+.price-unit {
+  font-size: 16px;
+  line-height: 25px;
+  color: var(--neutral-fg-default);
+  font-weight: 500;
+  letter-spacing: -0.3px;
+}
+
+.price-options {
+  margin-top: 12px;
+}
+
+/* Checkbox & Radio */
+.checkbox-label,
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox-input,
+.radio-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.checkbox-custom {
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid var(--neutral-stroke-default);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.checkbox-input:checked + .checkbox-custom {
+  background-color: var(--primary-bg-default);
+  border-color: var(--primary-stroke-default);
+}
+
+.checkbox-input:checked + .checkbox-custom::after {
+  content: '';
+  width: 12px;
+  height: 12px;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='12' viewBox='0 0 12 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 6L5 9L10 2' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: contain;
+}
+
+.checkbox-text {
+  font-size: 15px;
+  line-height: 20px;
+  color: var(--neutral-fg-default);
+  letter-spacing: -0.3px;
+}
+
+.radio-label {
+  margin-bottom: 12px;
+}
+
+.radio-custom {
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid var(--neutral-stroke-default);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.radio-input:checked + .radio-custom {
+  border-color: var(--primary-stroke-default);
+}
+
+.radio-input:checked + .radio-custom::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background-color: var(--primary-bg-default);
+  border-radius: 50%;
+}
+
+.radio-text {
+  font-size: 15px;
+  line-height: 20px;
+  color: var(--neutral-fg-default);
+  letter-spacing: -0.3px;
+}
+
+.trade-method-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* Image Upload */
+.image-upload-area {
+  margin-top: 12px;
+}
+
+.image-preview-container {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.image-preview-item {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--neutral-bg-base-basic);
+  border: 1px solid var(--neutral-stroke-subtle-1);
+}
+
+.image-preview-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-preview-item.empty {
+  border: 1px dashed var(--neutral-stroke-default);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.image-preview-item.empty:hover {
+  background-color: var(--effect-soft-hover);
+  border-color: var(--primary-stroke-default);
+}
+
+.image-upload-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: var(--neutral-fg-subtle-3);
+  cursor: pointer;
+}
+
+.image-upload-input {
+  display: none;
+}
+
+.image-remove-btn {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.image-remove-btn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: var(--neutral-fg-subtle-3);
+}
+
+.image-upload-hint {
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--neutral-fg-subtle-3);
+  letter-spacing: -0.3px;
+}
+
+/* Form Actions */
+.form-actions {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 768px;
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  background-color: var(--neutral-bg-default);
+  border-top: 1px solid var(--neutral-stroke-divider);
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.btn-primary,
+.btn-secondary {
+  flex: 1;
+  padding: 14px 24px;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: -0.3px;
+  font-family: inherit;
+}
+
+.btn-primary {
+  background-color: var(--primary-bg-default);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-bg-decorative);
+}
+
+.btn-primary:active {
+  background-color: var(--primary-bg-default);
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background-color: var(--neutral-bg-raised-1);
+  color: var(--neutral-fg-default);
+  border: 1px solid var(--neutral-stroke-default);
+}
+
+.btn-secondary:hover {
+  background-color: var(--effect-soft-hover);
+}
+
+.btn-secondary:active {
+  background-color: var(--effect-soft-down);
+}
+
+/* 반응형 디자인 */
+@media (max-width: 480px) {
+  .main-content {
+    padding: 20px 12px 100px;
+  }
+
+  .form-section {
+    margin-bottom: 28px;
+  }
+
+  .image-preview-item {
+    width: 80px;
+    height: 80px;
+  }
+
+  .form-actions {
+    padding: 12px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    padding: 12px 20px;
+    font-size: 15px;
+  }
+}

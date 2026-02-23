@@ -1,0 +1,81 @@
+/* 토스 FAQ 질문 스타일: padding 20px 0, 18px 600, border-bottom grey-100 */
+
+.sidebar {
+  width: 100%;
+  background: #ffffff;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.listItem {
+  margin-bottom: 0;
+}
+
+.groupLabel {
+  display: block;
+  padding: 20px 0 20px 16px;
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--toss-grey-700);
+  letter-spacing: -0.02em;
+}
+
+.sublist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 12px;
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--toss-grey-700);
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.listItem > .item {
+  padding-left: 16px;
+}
+
+.subItem {
+  padding-left: 32px;
+  color: #8b95a1;
+}
+
+.sublist .item.itemActive {
+  color: #191f28;
+  background: #F8FAFB;
+}
+
+.item:hover:not(.itemActive) {
+  background: #F8FAFB;
+  color: #191f28;
+}
+
+.item.itemActive {
+  font-weight: 600;
+  color: #191f28;
+  background: #F8FAFB;
+}
+
+.item.itemActive:hover {
+  background: #F8FAFB;
+  color: #191f28;
+}

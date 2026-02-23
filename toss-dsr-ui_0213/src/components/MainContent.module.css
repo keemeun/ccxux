@@ -1,0 +1,118 @@
+/* 토스 FAQ 답변 스타일: padding 10px 0 30px, grey-600, line-height 1.6 */
+
+.card {
+  background: #ffffff;
+  border-radius: 0;
+  border: none;
+  padding: 10px 0 30px 0;
+  min-height: 360px;
+}
+
+.placeholder {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  margin: 0;
+}
+
+.cardTitle {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.6;
+  color: var(--toss-grey-900);
+  margin: 0 0 12px;
+}
+
+.cardDesc {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  margin: 0 0 24px;
+}
+
+.principleList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.principleList section {
+  padding-top: 20px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--toss-grey-100);
+}
+
+.principleList section:first-child {
+  padding-top: 0;
+}
+
+.principleList section:last-child {
+  border-bottom: none;
+}
+
+.sectionBlock {
+  margin-bottom: 48px;
+}
+
+.sectionBlock:last-child {
+  margin-bottom: 0;
+}
+
+.tableWrap {
+  margin-top: 12px;
+  overflow-x: auto;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  background: #ffffff;
+  color: var(--toss-grey-600);
+  border: 1px solid var(--toss-grey-100);
+  border-radius: 0;
+}
+
+.dataTable th,
+.dataTable td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid var(--toss-grey-100);
+}
+
+.dataTable tr:last-child td {
+  border-bottom: none;
+}
+
+.dataTable th {
+  font-weight: 600;
+  color: var(--toss-grey-900);
+}
+
+.dataTable th:first-child,
+.dataTable td:first-child {
+  min-width: 180px;
+}
+
+.dataTable td {
+  color: var(--toss-grey-600);
+}
+
+.dataTable .tableCategory {
+  font-weight: 600;
+  color: var(--toss-grey-900);
+}
+
+.body {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  white-space: pre-wrap;
+}

@@ -1,0 +1,34 @@
+/* 토스 스타일 FAQ 핵심 CSS (toss.im/career/faq 동일) */
+:root {
+  --toss-grey-900: #191f28;
+  --toss-grey-700: #333d4b;
+  --toss-grey-600: #4e5968;
+  --toss-grey-100: #f2f4f6;
+  --toss-blue: #3182f6;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Pretendard", -apple-system, sans-serif;
+  color: var(--toss-grey-700);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}

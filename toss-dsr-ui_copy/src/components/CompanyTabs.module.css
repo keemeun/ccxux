@@ -1,0 +1,138 @@
+.wrapper {
+  margin-top: 20px;
+}
+
+.tabList {
+  position: relative;
+  display: flex;
+  gap: 4px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tab {
+  position: relative;
+  z-index: 1;
+  padding: 10px 16px;
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #8b95a1;
+  background: none;
+  border: none;
+  border-radius: var(--radius-s);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.tab:first-child {
+  padding-left: 0;
+}
+
+.tab span {
+  font-size: 18px;
+}
+
+.tab:hover {
+  color: #8b95a1;
+}
+
+.tabActive {
+  font-weight: 700;
+  color: #191f28;
+}
+
+.slidingIndicator {
+  position: absolute;
+  bottom: -1px;
+  height: 3px;
+  background: #191f28;
+  border-radius: var(--radius-full);
+  pointer-events: none;
+}
+
+.panel {
+  min-height: 80px;
+  margin-top: 24px;
+}
+
+.content {
+  font-family: var(--font-family);
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+}
+
+.contentBlock {
+  margin-bottom: 1em;
+}
+
+.contentBlock:last-child {
+  margin-bottom: 0;
+}
+
+.contentBlockTitle {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.25em;
+}
+
+.contentBlockBody {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  padding-left: 1.25em;
+}
+
+.bodyItem {
+  display: flex;
+  margin-bottom: calc(0.5em - 2px);
+}
+
+.bodyItem:last-child {
+  margin-bottom: 0;
+}
+
+.bodyBullet {
+  flex-shrink: 0;
+  margin-right: 0.35em;
+}
+
+.bodyItemContent {
+  flex: 1;
+  min-width: 0;
+  color: rgba(78, 89, 104, 1);
+}
+
+.bodyItemLabel {
+  font-weight: 400;
+}
+
+.bodyItemDesc {
+  margin-left: 0;
+}
+
+.bodySubhead {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin-top: 0.75em;
+  margin-bottom: calc(0.25em + 2px);
+}
+
+.bodySubhead:first-child {
+  margin-top: 0;
+}
+
+.bodyParagraph {
+  margin-bottom: 0.5em;
+}
+
+.bodyParagraph:last-child {
+  margin-bottom: 0;
+}

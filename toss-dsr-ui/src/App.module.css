@@ -1,0 +1,51 @@
+/* 토스 FAQ 페이지와 100% 동일한 디자인 */
+
+.app {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+.header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 48px 48px;
+}
+
+.pageTitle {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+  color: var(--toss-grey-900);
+  margin: 0 0 12px;
+}
+
+.pageDesc {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  margin: 0;
+}
+
+.layout {
+  display: flex;
+  gap: 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 48px 80px;
+}
+
+.aside {
+  width: 260px;
+  flex-shrink: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+}

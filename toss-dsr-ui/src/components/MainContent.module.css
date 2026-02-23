@@ -1,0 +1,190 @@
+/* 토스 FAQ 답변 스타일: padding 10px 0 30px, grey-600, line-height 1.6 */
+
+.card {
+  background: #ffffff;
+  border-radius: 0;
+  border: none;
+  padding: 10px 0 30px 0;
+  min-height: 360px;
+}
+
+.placeholder {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  margin: 0;
+}
+
+.cardTitle {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.6;
+  color: var(--toss-grey-900);
+  margin: 0 0 12px;
+}
+
+.cardSubTitle {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.5;
+  color: var(--toss-grey-900);
+  margin: 16px 0 10px;
+}
+
+.cardDesc {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  margin: 0 0 24px;
+}
+
+.principleList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.principleList section {
+  padding-top: 20px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--toss-grey-100);
+}
+
+.principleList section:first-child {
+  padding-top: 0;
+}
+
+.principleList section:last-child {
+  border-bottom: none;
+}
+
+.sectionBlock {
+  margin-bottom: 52px;
+}
+
+.sectionBlock:last-child {
+  margin-bottom: 0;
+}
+
+.tableWrap {
+  margin-top: 12px;
+  overflow-x: auto;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  background: #ffffff;
+  color: var(--toss-grey-600);
+  border: 1px solid #e2e8f0;
+  border-radius: 0;
+}
+
+.dataTable th,
+.dataTable td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: pre-wrap;
+}
+
+.dataTable tr:last-child td {
+  border-bottom: none;
+}
+
+.dataTable th {
+  font-weight: 600;
+  color: var(--toss-grey-900);
+}
+
+.dataTable th:first-child,
+.dataTable td:first-child {
+  min-width: 180px;
+}
+
+.dataTable td {
+  color: var(--toss-grey-600);
+}
+
+.dataTable .tableCategory {
+  font-weight: 600;
+  color: var(--toss-grey-900);
+}
+
+.body {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  white-space: pre-wrap;
+}
+
+/* 섹션 최상단 문구 다음 불릿 리스트와의 여백 */
+.bodyIntroGap {
+  margin-bottom: 16px;
+}
+
+/* 최상단 문구 전용 (목적 등 단일 카드 본문) */
+.bodyIntro {
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--toss-grey-600);
+  white-space: pre-wrap;
+}
+
+.highlightBox {
+  margin: 20px 0 0;
+  padding: 18px 20px;
+  background: #F8FAFB;
+  border-left: 4px solid var(--toss-blue);
+  border-radius: 0 8px 8px 0;
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--toss-grey-700);
+  quotes: none;
+}
+
+.highlightBoxParagraph {
+  margin: 0 0 8px;
+  white-space: pre-wrap;
+}
+
+.highlightBoxParagraph:last-child {
+  margin-bottom: 0;
+}
+
+.highlightBoxParagraph:first-child {
+  font-weight: 600;
+  color: var(--toss-grey-900);
+}
+
+.linkList {
+  margin: 12px 0 0;
+  padding: 0 0 0 20px;
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--toss-grey-600);
+  list-style: disc;
+}
+
+.linkList a {
+  color: var(--toss-blue, #3182f6);
+  text-decoration: none;
+}
+
+.linkList a:hover {
+  text-decoration: underline;
+}

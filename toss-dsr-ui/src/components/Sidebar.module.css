@@ -1,0 +1,69 @@
+/* 토스 FAQ 질문 스타일: padding 20px 0, 18px 600, border-bottom grey-100 */
+
+.sidebar {
+  width: 100%;
+  background: #ffffff;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.listItem {
+  margin-bottom: 0;
+}
+
+.groupLabel {
+  display: block;
+  padding: 20px 0;
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--toss-grey-700);
+  letter-spacing: -0.02em;
+}
+
+.sublist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  font-family: "Pretendard", -apple-system, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--toss-grey-700);
+  text-align: left;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.subItem {
+  padding-left: 16px;
+  color: #8b95a1;
+}
+
+.sublist .item:hover,
+.sublist .item.itemActive {
+  color: var(--toss-blue);
+}
+
+.item:hover {
+  color: var(--toss-blue);
+}
+
+.itemActive {
+  font-weight: 600;
+  color: var(--toss-blue);
+}
